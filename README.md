@@ -1,0 +1,2 @@
+# hackernews_viewerjp
+hackernewsを日本語で見やすくするプログラムです。
